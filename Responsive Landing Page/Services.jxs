@@ -1,0 +1,25 @@
+import { motion } from "framer-motion";
+
+export default function Services() {
+  return (
+    <section id="services" className="section">
+      <h2>What I Worked On</h2>
+
+      <div className="cards">
+        {["Responsive UI", "React Components", "Clean Code"].map((item, i) => (
+          <motion.div
+            key={i}
+            className="card"
+          >
+            {item}
+          </motion.div>
+        ))}
+        <motion.div
+  initial={{ opacity: 1 }}
+  animate={{ opacity: 1 }}
+>
+
+      </div>
+    </section>
+  );
+}
